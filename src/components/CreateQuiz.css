@@ -1,0 +1,115 @@
+
+.create-page {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px 0;
+}
+
+.create-page h2 {
+  text-align: center;
+  color: #3678ed;
+  font-size: 27px;
+  margin-bottom: 30px;
+}
+
+.create-page h3 {
+  margin: 25px 0 15px;
+  color: #26334a;
+}
+
+.create-page label {
+  display: block;
+  margin-top: 17px;
+  color: #344158;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.create-page input,
+.create-page select {
+  width: 100%;
+  padding: 14px;
+  margin-top: 9px;
+  border: 1px solid #dce2eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #344158;
+  background: #fbfcfe;
+  outline: none;
+  transition: 0.2s;
+}
+
+.create-page input:focus,
+.create-page select:focus {
+  border-color: #3678ed;
+  background: white;
+  box-shadow: 0 0 0 3px #3678ed18;
+}
+
+.create-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.create-buttons button {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-question {
+  background: #3678ed;
+}
+
+.add-question:hover {
+  background: #245bbd;
+}
+
+.save-quiz {
+  background: #26a783;
+}
+
+.save-quiz:hover {
+  background: #198464;
+}
+
+.back-quiz {
+  background: #7b8799;
+}
+
+.back-quiz:hover {
+  background: #626e80;
+}
+
+.question-count {
+  margin-top: 22px;
+  color: #3678ed;
+  font-weight: 600;
+}
+
+.created-questions {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f5f8fd;
+  border: 1px solid #e5ebf5;
+  border-radius: 10px;
+}
+
+.created-questions h3 {
+  margin-top: 0;
+}
+
+.created-questions p {
+  padding: 10px;
+  margin-top: 8px;
+  background: white;
+  border-radius: 7px;
+  color: #536178;
+  font-size: 14px;
+}

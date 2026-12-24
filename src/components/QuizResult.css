@@ -1,0 +1,57 @@
+
+.result-page {
+  text-align: center;
+  padding: 45px 10px;
+}
+
+.result-page h2 {
+  color: #26334a;
+  margin: 15px;
+  font-size: 25px;
+}
+
+.result-circle {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 10px solid #3678ed;
+  background: #f1f6ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 35px auto;
+}
+
+.result-circle h1 {
+  color: #3678ed;
+  font-size: 43px;
+}
+
+.result-page p {
+  margin: 14px;
+  color: #68758a;
+  font-size: 15px;
+}
+
+.result-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.result-buttons button {
+  padding: 13px 27px;
+  border: none;
+  border-radius: 8px;
+  background: #3678ed;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.result-buttons button:hover {
+  background: #245bbd;
+}
